@@ -43,6 +43,8 @@ Team-specific roster data and deploy config live in `.local/` (gitignored, never
 
 ## Current Status
 
+**Status check 2026-12-20:** Committed state is v0.2.1 (2026-10-17). The working tree holds an uncommitted v0.2.2 change dated 2026-12-03: recorded sample voices for people with no ElevenLabs key (`js/tts-sample.js`, `scripts/record-sample-voices.mjs`, `tests/tts-sample.test.js`, edits to 7 files). The `voices/` folder is empty, so the recordings were never made and nothing shipped. The "no deploy script" item below is out of date: `scripts/deploy` and CI-on-push were added 2026-05-25 and 2026-05-29.
+
 🟡 **active** — functional MVP. Public reference project. Personal instance (Monty) used at actual lacrosse games.
 
 Current version: **v0.2.1** (2026-10-17). Analytics: self-hosted GoatCounter at `https://ugh.8a9s.com` (see the 2026-10-17 session log entry; Plausible is retired).
